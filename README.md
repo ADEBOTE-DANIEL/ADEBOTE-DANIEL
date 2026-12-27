@@ -40,4 +40,5 @@ Adeleke University | 2021–2025
 ### 🤝 Connect With Me
 
 - **Portfolio:** [danieladebote-portfolio.onrender.com](https://danieladebote-portfolio.onrender.com)
-- **LinkedIn:** [Daniel Adebote](https://www.linkedin.com/in/daniel-adebote-4683093b2)
+- **LinkedIn:** [Daniel Adebote](https://www.linkedin.com/in/daniel-adebote-37101833a
+)
